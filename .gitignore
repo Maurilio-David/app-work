@@ -1,0 +1,57 @@
+# Ignore files for DCVS#
+.DS_Store
+.atomic
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+.gradle/
+gradle-wrapper.jar
+/local.properties
+*.jks
+*.keystore
+*.iml
+.idea/
+*.log
+pod-Manifest.lock
+pods/
+.symlinks/
+flutter/flutter_export_environment.sh
+release/
+
+# Build and environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# App builds
+*.apk
+*.ipa
+*.aab
+dist/
+
+# Misc
+/coverage/
+/lib/generated_plugin_registrant.dart
+
+# Testing
+.dart_tool/build_directory/
+
+# Fastlane
+fastlane/
